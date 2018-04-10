@@ -3,7 +3,7 @@ You need to have 'General-Admin' role to see Admin menu. New actors need to have
 You need to have 'ActorAdmin' role to add new actor. 
 1. Go to **Admin** > **User Management**
 2. Click **Add New Actor**
-3. Fill required(*****) inputs. User ID is the LDAP username.
+3. Fill required(*) inputs. User ID is the LDAP username.
 4. Click **Register**
 			
 ### Edit an existing actor
