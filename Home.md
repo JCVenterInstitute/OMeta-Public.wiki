@@ -3,6 +3,7 @@ Welcome to the OMeta documentation!
 * [Prerequisites](Installation#prerequisites)
 * [Build from Git](Installation#build-from-git)
 * [Create Database](Installation#create-database)
+* [Configure Wildfly](Installation#configure-wildfly)
 
 ### Administration
 * [Actor](Actor)
