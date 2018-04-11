@@ -20,8 +20,6 @@ ant ear
 cp OMeta-Public/dist/ometa.ear OMeta-Public/build/target/standalone-ometa/deployments
 ```
 
-6. Copy `modules` and `standalone-ometa` folders to your **wildfly** directory.
-
 ### Create Database
 
 1. Create database and database objects for OMETA and GUID application
@@ -43,3 +41,5 @@ $mysql> source db/OMETA_IFX_PROJECTS_db.sql
 ```shell
 $mysql> source db/OMETA_GUID_db.sql
 ```
+
+### Configure Wildfly
