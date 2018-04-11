@@ -10,7 +10,7 @@
 ### Build from Git
 
 1. Fork this repository on Github.
-2. Clone *your forked repository* (not our original one) to your hard drive with `git clone https://github.com/YOURUSERNAME/OMeta-Public.git`
+2. Clone *your forked repository* (not our original one) to your system `git clone https://github.com/YOURUSERNAME/OMeta-Public.git`
 3. `cd OMeta-Public/build`
 4. Generate `ometa.ear` file into `OMeta-Public/dist`:
 
