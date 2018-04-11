@@ -1,7 +1,7 @@
 ### Setup a Project
 You can setup a project from scratch or clone metadata from existing project into new one. You cannot edit the project name once it is created.
 ### Create a Project from scratch
-1. Go to **Admin > **Project Management**
+1. Go to **Admin** > **Project Management**
 2. Click **Project Setup**
 3. Fill the form. General-Edit and General-View are the suggested group options.
 4. Click **Create Project**
