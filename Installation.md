@@ -12,11 +12,15 @@
 1. Fork this repository on Github.
 2. Clone *your forked repository* (not our original one) to your system `git clone https://github.com/YOURUSERNAME/OMeta-Public.git`
 3. `cd OMeta-Public/build`
-4. Generate `ometa.ear` file into `OMeta-Public/dist`:
+4. Untar `target.tar` file which includes `modules',`standalone-ometa` and `scripts` folders.
+5. Generate  the most recent `ometa.ear` file into `OMeta-Public/dist` and copy to `standalone-ometa/deployments/`
 
 ```shell
 ant ear
+cp OMeta-Public/dist/ometa.ear OMeta-Public/build/target/standalone-ometa/deployments
 ```
+
+6. Copy `modules` and `standalone-ometa` folders to your **wildfly** directory.
 
 ### Create Database
 
