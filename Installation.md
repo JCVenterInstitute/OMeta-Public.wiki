@@ -3,7 +3,7 @@
  - **Linux, Windows or MacOS**
  - **Java 1.8 or newer** - http://www.oracle.com/technetwork/java/javase/downloads/index.html
  - **MySQL 5.6 or newer** - https://www.mysql.com/downloads/
- - **OpenLDAP** — Required for user registration/management.
+ - **OpenLDAP** - Required for user registration/management.
  - **Wildfly 10** - http://wildfly.org/downloads/
  - **Ant** - https://ant.apache.org/bindownload.cgi
 
