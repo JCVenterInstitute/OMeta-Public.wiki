@@ -43,3 +43,11 @@ $mysql> source db/OMETA_GUID_db.sql
 ```
 
 ### Configure Wildfly
+
+1. Update `OMeta-Public/build/target/standalone-ometa/configuration/standalone.xml` file with your mysql configuration. 
+* Replace GUID mysql server information `[GUID_SERVER_URL]` with your GUID connection url and security credentials `[GUID_SERVER_USERNAME]` with username and `[GUID_SERVER_PASSWORD]` with password.
+* Replace OMeta mysql server information `[OMETA_SERVER_URL]` with your GUID connection url and security credentials `[OMETA_SERVER_USERNAME]` with username and `[OMETA_SERVER_PASSWORD]` with password.
+* Replace your LDAP configuration `[LDAP_URL]` with your LDAP host, and change `[COMPANY_DOMAIN]` with your company domain. Dont forget to edit related module options if your LDAP configuration is different.
+> If you want to replace the security name (jcvi), you need to update related fields under security realm in `standalone.xml` and in `jboss-web.xml`
+* Replace default host `[DEFAULT_HOST]` fields with your host.
+2. Copy `OMeta-Public/build/target/modules` and `OMeta-Public/build/target/standalone-ometa` folders into your `wildfly` instance.
