@@ -49,5 +49,24 @@ $mysql> source db/OMETA_GUID_db.sql
 * Replace OMeta mysql server information `[OMETA_SERVER_URL]` with your GUID connection url and security credentials `[OMETA_SERVER_USERNAME]` with username and `[OMETA_SERVER_PASSWORD]` with password.
 * Replace your LDAP configuration `[LDAP_URL]` with your LDAP host, and change `[COMPANY_DOMAIN]` with your company domain. Dont forget to edit related module options if your LDAP configuration is different.
 > If you want to replace the security name (jcvi), you need to update related fields under security realm in `standalone.xml` and in `jboss-web.xml`
-* Replace default host `[DEFAULT_HOST]` fields with your host.
+* Replace default host `[DEFAULT_HOST]` field with your host.
 2. Copy `OMeta-Public/build/target/modules` and `OMeta-Public/build/target/standalone-ometa` folders into your `wildfly` instance.
+
+Start
+```shell
+<wildfly>/bin/standalone.sh -Djboss.server.base.dir=<wildfly>/standalone-ometa
+```
+
+Stop
+```shell
+<wildfly>/bin/jboss-cli.sh -Djboss.server.base.dir=<wildfly>/standalone-ometa --connect controller=<HOST>:9990 command=:shutdown
+```
+
+Debug 
+```shell
+<wildfly>/bin/standalone.sh -Djboss.server.base.dir=<wildfly>/standalone-ometa --debug 8787
+```
+
+> Replace <wildfly> with your wildfly path. 
+
+You can now access to Ometa at http://<hostname>:8080/ometa
