@@ -69,4 +69,4 @@ Debug
 
 
 
-You can now access to Ometa at http://<hostname>:8080/ometa
+You can now access to Ometa at <http://<hostname>:8080/ometa>
