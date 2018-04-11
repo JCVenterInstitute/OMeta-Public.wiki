@@ -1,5 +1,8 @@
 Welcome to the OMeta documentation!
-### [Installation](Installation)
+### Installation
+* [Prerequisites](Installation#prerequisites)
+* [Build from Git](Installation#build-from-git)
+* [Create Database](Installation#create-database)
 
 ### Administration
 * [Actor](Actor)
