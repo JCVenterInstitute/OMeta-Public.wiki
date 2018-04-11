@@ -66,7 +66,7 @@ Debug
 ```shell
 <wildfly>/bin/standalone.sh -Djboss.server.base.dir=<wildfly>/standalone-ometa --debug 8787
 ```
-
+> Replace ```<wildfly>``` with your wildfly path. 
 
 
 You can now access to Ometa at ```http://<hostname>:8080/ometa```
