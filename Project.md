@@ -6,7 +6,7 @@ You can setup a project from scratch or clone metadata from existing project int
 3. Fill the form. General-Edit and General-View are the suggested group options.
 4. Click **Create Project**
 				
-### Create a Project & Clone metada from existing project
+### Create a Project & Clone metadata from existing project
 1. Go to **Admin** > **Project Registration**
 2. Select Project Name that you want to clone metadata
 3. Select Event Name ProjectRegistration 
