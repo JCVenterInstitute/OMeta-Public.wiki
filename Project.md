@@ -36,6 +36,20 @@ Project attributes allow users to define all project attributes that users would
 > Helpful Link: [Event Meta Attributes column definitions](#)
 
 > You can add multiple attributes after the first event setup.
+
+# Setup Sample Events
+**SampleRegistration** and **SampleUpdate** events will allow users to configure and customize sample level attributes. All the attributes that users would like to track at sample level should be checked as a sample metadata.
+
+1. Go to **Admin** > **Metadata Setup**
+2. Select the project from drop-down list. 
+2. Click **Add Event Meta Attribute** and select **SampleRegistration** event type.
+> Event types **SampleRegistration** and **SampleUpdate** should exist if you created the database through installation steps. Otherwise, you can add new event types  **SampleRegistration** and **SampleUpdate** through [How to add a new event type](#)
+3. Select an attribute and check **Active** and **Sample Metadata** boxes. Check **Sample Required** box if the attribute is prerequisite for the sample.
+4. Click **Setup Event**
+5. Repeat steps for **SampleUpdate**
+> Helpful Link: [Event Meta Attributes column definitions](#)
+
+> You can add multiple attributes after the first event setup.
 			
 # Delete an existing project
 Ometa currently doesn't allow to delete any existing project. You can remove 'General-View' and 'General-Edit' roles to limit their access. 
