@@ -15,3 +15,14 @@ Welcome to the OMeta documentation!
   * [Delete an existing project](Project#delete-an-existing-project)
 * [Dictionary]
 * [Json]
+* [CLI]
+
+### User
+* [Submit Data](User#submit-data)
+  * [Register Sample](User#register-sample)
+  * [Load Event Data](User#load-event-data)
+* [Edit Data](User#edit-data)
+  * [Edit Sample Data](User#edit-sample-data)
+  * [Edit Event Data](User#edit-event-data)
+* [Search Data](User#search-data)
+* [Export Data](User#export-data)
