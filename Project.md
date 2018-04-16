@@ -34,6 +34,7 @@ Project attributes allow users to define all project attributes that users would
 3. Select an attribute and check **Active** and **Project Metadata** boxes.
 4. Click **Setup Event**
 > Helpful Link: [Event Meta Attributes column definitions](#)
+
 > You can add multiple attributes after the first event setup.
 			
 # Delete an existing project
