@@ -8,5 +8,9 @@ Welcome to the OMeta documentation!
 ### Administration
 * [Actor](Actor)
 * [Project](Project)
+  * [Setup a Project](Project#setup-a-project)
+  * [Edit a Project](Project#edit-a-project)
+  * [Setup Project Attributes](Project#setup-project-attributes)
+  * [Delete an existing project](Project#delete-an-existing-project)
 * [Dictionary]
 * [Json]
