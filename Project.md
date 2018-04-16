@@ -30,7 +30,7 @@ Project attributes allow users to define all project attributes that users would
 1. Go to **Admin** > **Metadata Setup**
 2. Select the new project from drop-down list. 
 2. Click **Add Event Meta Attribute** and select **ProjectUpdate** event type.
-> Event type **ProjectUpdate** should be exist if you created the database through installation steps. Otherwise, you can add a new event type **ProjectUpdate** through [How to add a new event type](#)
+> Event type **ProjectUpdate** should exist if you created the database through installation steps. Otherwise, you can add a new event type **ProjectUpdate** through [How to add a new event type](#)
 3. Select an attribute and check **Active** and **Project Metadata** boxes.
 4. Click **Setup Event**
 > Helpful Link: [Event Meta Attributes column definitions](#)
