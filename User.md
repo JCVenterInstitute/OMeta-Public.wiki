@@ -61,3 +61,13 @@ You can edit single or multiple data at the same time.
 6. Select **Sample Name** that you want to edit. If there is any attribute data for the event, it will be loaded into related fields after you select the sample name. 
 7. Make your changes.
 6. Click **Submit to OMETA**
+
+# Search Data
+
+1. Go to **Search and Edit Data**
+2. Select the project from drop-down list and project/sample details will be loaded into page.
+
+You can search within samples using our advanced search tool.
+* Click **filter button** to expand advanced search options. You can filter data using multiple fields and search operations such as ‘equal’, ‘like’, or ‘in’, and joins multiple fields with Boolean operators ‘AND’, ‘OR’ or ‘NOT’. 
+* Click **Apply** button to update the table.
+
