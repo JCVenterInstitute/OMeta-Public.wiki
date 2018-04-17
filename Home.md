@@ -26,3 +26,9 @@ Welcome to the OMeta documentation!
   * [Edit Event Data](User#edit-event-data)
 * [Search Data](User#search-data)
 * [Export Data](User#export-data)
+
+### Helpful Information
+* [How to add a new attribute?](Helpful-Information#how-to-add-a-new-attribute)
+* [How to add a new event type?](Helpful-Information#how-to-add-a-new-event-type)
+* [Event Meta Attributes column definitions](Helpful-Information#event-meta-attributes-column-definitions)
+* [Input Types and Validation](Helpful-Information#input-types-and-validation)
