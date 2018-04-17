@@ -24,7 +24,7 @@ You can edit general project settings including public&secure&groups. You cannot
 4. Click **Update Project**
 
 # Setup Project Attributes
-> Helpful link: [How to add a new attribute](#)
+> Helpful link: [How to add a new attribute](Helpful-Information#how-to-add-a-new-attribute)
 
 Project attributes allow users to define all project attributes that users would like to track at project level. 
 1. Go to **Admin** > **Metadata Setup**
@@ -33,7 +33,7 @@ Project attributes allow users to define all project attributes that users would
 > Event type **ProjectUpdate** should exist if you created the database through installation steps. Otherwise, you can add a new event type **ProjectUpdate** through [How to add a new event type](#)
 3. Select an attribute and check **Active** and **Project Metadata** boxes.
 4. Click **Setup Event**
-> Helpful Link: [Event Meta Attributes column definitions](#)
+> Helpful Link: [Event Meta Attributes column definitions](Helpful-Information#event-meta-attributes-column-definitions)
 
 > You can add multiple attributes after the first event setup.
 
@@ -47,7 +47,7 @@ Project attributes allow users to define all project attributes that users would
 3. Select an attribute and check **Active** and **Sample Metadata** boxes. Check **Sample Required** box if the attribute is prerequisite for the sample.
 4. Click **Setup Event**
 5. Repeat steps for **SampleUpdate**
-> Helpful Link: [Event Meta Attributes column definitions](#)
+> Helpful Link: [Event Meta Attributes column definitions](Helpful-Information#event-meta-attributes-column-definitions)
 
 > You can add multiple attributes after the first event setup.
 			
