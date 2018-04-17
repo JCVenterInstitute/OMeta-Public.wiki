@@ -13,7 +13,7 @@ Welcome to the OMeta documentation!
   * [Setup Project Attributes](Project#setup-project-attributes)
   * [Setup Sample Events](Project#setup-sample-events)
   * [Delete an existing project](Project#delete-an-existing-project)
-* [Dictionary]
+* [Dictionary](Dictionary)
 * [Json]
 * [CLI]
 
