@@ -71,3 +71,26 @@ You can search within samples using our advanced search tool.
 * Click **filter button** to expand advanced search options. You can filter data using multiple fields and search operations such as ‘equal’, ‘like’, or ‘in’, and joins multiple fields with Boolean operators ‘AND’, ‘OR’ or ‘NOT’. 
 * Click **Apply** button to update the table.
 
+# Export Data
+
+### Using Report Page
+
+1. Go to **Report**
+2. Select the project from drop-down list and project/sample/event details will be loaded into page.
+3. Select attributes you want to generate on the report.
+4. Click one of **Excel**, **CSV**, **PDF** buttons to export data in the right format. You can also copy the data on table using **Copy** button. 
+
+### Using Search Page
+
+1. Go to **Search and Edit Data**
+2. Select the project from drop-down list and project/sample details will be loaded into page.
+
+Export all data in the table:
+
+3. Click one of **Excel**, **CSV**, **PDF** buttons to export data in the right format. You can also copy the data on table using **Copy** button. 
+
+Export specific samples:
+
+3. Click the checkbox near related samples and click **Export Sample(s)** button.
+4. Select the event that you want to export the data from. 
+
