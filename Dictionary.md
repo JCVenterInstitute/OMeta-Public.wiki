@@ -14,6 +14,8 @@ This feature allows users to maintain large controlled lists (e.g. species, genu
 4. Click **Dependent** checkbox if the dictionary has a parent one. Then select **Parent Type** 
 5. Click **Add**
 
+> Check [Input Types and Validation](Helpful-Information#input-types-and-validation) to see how dictionary can be used. 
+
 # Activate/Deactivate Dictionary
 
 You can activate or deactivate existing dictionary. New dictionaries are activated automatically. Deactivated dictionary will not show up in the group.
