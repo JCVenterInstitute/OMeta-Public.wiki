@@ -15,7 +15,7 @@ The JSON export management page allows an administrator to set-up and schedule p
 **attributes:** Data based on attribute names to be exported.  
 **screenAttributes:** Limit attribute names if you want to filter data later.  
 **sorting:** Sorting algorithm.  
-**filePath:** Exact path that json file will be generated to  
+**filePath:** Exact path that json file will be generated to.  
 **domain:**  Domain name for the generated file.
 
 > Use **comma(,)** for multiple values.
