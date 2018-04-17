@@ -19,7 +19,7 @@ The JSON export management page allows an administrator to set-up and schedule p
 **domain:**  Domain name for the generated file.
 
 > Use **comma(,)** for multiple values.
-> Increase number for different files. (eg. fileName.1= // projectNames.1= ..)
+> Increase number for different files. (eg. fileName.1=test // projectNames.1=Test_Project1,Test_Project2 //...)
 
 JsonProducer is scheduled to run 7 AM (server time) every morning. You can edit [JsonProducerBean](https://github.com/JCVenterInstitute/OMeta-Public/blob/master/main/src/java/org/jcvi/ometa/stateless_session_bean/JsonProducerBean.java) to update scheduler time.
 
