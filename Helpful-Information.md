@@ -23,7 +23,7 @@
 **Active:** Uncheck if the attribute is not used anymore.  
 **Required:** Check if the attribute is required.  
 **Sample Required:** Check if a sample is required to submit this attribute.  
-**Default Options:** Input options can be customized into a drop-down, multi-select drop-down, checkbox, radio buttons, and data lists. See [Input Types and Validation](#) for detailed explanation.  
+**Default Options:** Input options can be customized into a drop-down, multi-select drop-down, checkbox, radio buttons, and data lists. See [Input Types and Validation](#input-types-and-validation) for detailed explanation.  
 **Desc:** Description of attribute. This will be displayed as a tool-tip.  
 **Value Length:** Maximum length allowed for the value.  
 **Ontology:** Set ontology options for the attribute. Start typing to see the list of related options.  
