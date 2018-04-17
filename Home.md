@@ -14,7 +14,7 @@ Welcome to the OMeta documentation!
   * [Setup Sample Events](Project#setup-sample-events)
   * [Delete an existing project](Project#delete-an-existing-project)
 * [Dictionary](Dictionary)
-* [Json]
+* [Json](Json)
 * [CLI]
 
 ### User
