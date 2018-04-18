@@ -15,7 +15,7 @@ Welcome to the OMeta documentation!
   * [Delete an existing project](Project#delete-an-existing-project)
 * [Dictionary](Dictionary)
 * [Json](Json)
-* [CLI]
+* [Command Line Interface(CLI)](CLI)
 
 ### User
 * [Submit Data](User#submit-data)
