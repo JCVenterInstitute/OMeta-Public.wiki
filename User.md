@@ -8,7 +8,7 @@ There are four different tabs on Submit Data page;
 
 **Bulk Submission:** You can choose or drag/drop CSV files and submit to Ometa. Bulk uploader will process the files and send an email with the result to the user.
 
-> Helpful Link: [How to setup bulk uploader](#)
+> Helpful Link: [How to setup bulk uploader](CLI#bulk_loadersh)
 
 > You can download CSV template file to use for Excel Template and Bulk Submission by clicking **Download Template** button which will be available after you choose **Project Name** and **Event Name**.
 
