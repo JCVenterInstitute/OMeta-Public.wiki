@@ -22,6 +22,12 @@ This script generates json files same as GUI (**Admin** > **Json Management** > 
 
 ### download_data.sh
 
+You can download sample data triggering this script. Project Name and Event Name are required. Output directory is optional. If you don't specify output directory, file will be generated to the current directory. 
+
+**USAGE:** .../ometa/cli/download_data.sh PROJECT_NAME EVENT_NAME OUTPUT_DIR
+
+> .../ometa/cli/download_data.sh Test_Project SampleUpdate
+
 ### load_batch.sh
 
 ### load_multiple.sh
