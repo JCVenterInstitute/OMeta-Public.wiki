@@ -23,5 +23,7 @@ The JSON export management page allows an administrator to set-up and schedule p
 
 JsonProducer is scheduled to run 7 AM (server time) every morning. You can edit [JsonProducerBean](https://github.com/JCVenterInstitute/OMeta-Public/blob/master/main/src/java/org/jcvi/ometa/stateless_session_bean/JsonProducerBean.java) to update scheduler time.
 
+You can also generate Json files through **Admin** > **Json Management** > **Generate JSON**
+
 
 
