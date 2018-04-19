@@ -31,3 +31,28 @@ You can download sample data triggering this script. Project Name and Event Name
 ### load_batch.sh
 
 ### load_multiple.sh
+
+You can setup multiple project/event metadata and lookup values. You just need to provide **CSV** file path. 
+
+> Add an empty line between different setups.  
+
+**USAGE:** .../ometa/cli/load_multiple.sh SETUP_FILE.csv
+
+> .../ometa/cli/load_multiple.sh multiple_setup.csv
+
+**Syntax:**
+
+> LookupValues  
+> AttributeName,AttributeDataType,AttributeType
+> 
+> Project  
+> ProjectName,ParentProjectName,ProjectLevel,Public
+> 
+> ProjectMetaAttributes  
+> ProjectName,Label,DataType,Required,AttributeName,Desc,Options,Order
+> 
+> SampleMetaAttributes  
+> ProjectName,Label,DataType,Required,AttributeName,Desc,Options,Order
+> 
+> EventMetaAttributes  
+> ProjectName,EventName,SampleRequired,Label,DataType,Required,AttributeName,Desc,Options,Order
