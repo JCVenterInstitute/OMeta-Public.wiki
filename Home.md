@@ -1,4 +1,7 @@
 Welcome to the OMeta documentation!
+
+[Tutorial](Tutorial)
+
 ### Installation
 * [Prerequisites](Installation#prerequisites)
 * [Build from Git](Installation#build-from-git)
