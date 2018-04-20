@@ -54,3 +54,25 @@ Section starting with **EventMetaAttributes** is to setup event meta attributes.
 > .../ometa/cli/load_multiple.sh SampleSequencingAssaySetup.csv
 
 ## Load Project and Event Data
+
+File data template header (first three lines) describes details about data load. First line starts with **#DataTemplate:** following with **EventName**. Second line has required attribute names for the related event and third line gives the hint about each attribute. 
+
+[ProjectUpdate_template.csv](#) file will be used to update MIxS Demo Project data. 
+
+| #DataTemplate:ProjectUpdate  | | | | |
+| --- | --- | --- | --- | --- |
+| ProjectName | Submit to INSDC | Investigation Type | project_name | Experimental Factor | 
+| #string *Required | #float optional | #string optional[dropdown(eukaryote;bacteria_archaea;plasmid;virus;organelle;metagenome;mimarks-survey;mimarks-specimen)] | #string optional | #string optional | 
+| MIxS Demo Project | 1111 | metagenome | MIxS Human Gut | family history |
+
+> .../ometa/cli/load_batch.sh ProjectUpdate_template.csv .
+
+[SampleRegistration_template.csv](#) file will be used to register sample for MIxS Demo Project. 
+
+| #DataTemplate:SampleRegistration  | | | | | | | | | | | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ProjectName | SampleName | ParentSample | Public | Lat Lon | Geo Loc Name | Collection Date | Env Biome | Env Feature | Env Material | Env Package | Ref Biomaterial | Isol Growth Condt | Seq Meth | Assembly | Assembly Name | Finishing Strategy | Annot Source |
+| #string *Required | #string *Required | #string optional | #int *Required | #string optional | #string optional | #string optional | #string optional | #string optional | #string optional | #string optional | #string optional | #string optional | #string optional | #string optional | #string optional | #string optional | #string optional | 
+|MIxS Demo Project | Test_Sample |  | 1 | 54 N 8 E | Germany:Sylt:Hausstrand | 2008 | mud | cliff | soil |  |  |  | Sanger dideoxysequencing |  | HuRef |  | |
+
+> .../ometa/cli/load_batch.sh SampleRegistration_template.csv .
