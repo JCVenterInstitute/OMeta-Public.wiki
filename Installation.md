@@ -28,6 +28,8 @@ cp OMeta-Public/dist/ometa.ear OMeta-Public/build/target/standalone-ometa/deploy
 $mysql> -h <Mysql-host> -u <user> -p
 ```
 
+> Update **testuser** with your admin username on **OMETA_IFX_PROJECTS_db.sql** to be able to access OMeta on startup.  
+
 2. Run script `OMETA_IFX_PROJECTS_db.sql` to set database and users. Script will create `ifx_projects` database, and `ifx_projects_app` and `ifx_projects_adm` users. Default password is `welcome`,and it should be changed before production use.
 > You can run OMETA_IFX_PROJECTS_db_Cleanup.sql script to clean up database ifx_projects and its users.
 
