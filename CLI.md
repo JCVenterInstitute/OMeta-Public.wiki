@@ -30,9 +30,13 @@ You can download sample data triggering this script. Project Name and Event Name
 
 ### load_batch.sh
 
+You can load data for single event. You can download template file by clicking on **Submit Data** page **Download Template** button which will be available after you choose Project Name and Event Name.
+
+**USAGE:** .../ometa/cli/load_multiple.sh SETUP_FILE.csv OUTPUT_PATH
+
 ### load_multiple.sh
 
-You can setup multiple project/event metadata and lookup values. You just need to provide **CSV** file path. 
+You can load multiple project/event metadata and lookup values. You just need to provide **CSV** file path. 
 
 > Add an empty line between different setups.  
 
