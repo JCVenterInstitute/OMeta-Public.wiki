@@ -7,7 +7,7 @@ This tutorial gives a quick introduction to OMeta application about how to setup
 
 ## Setup Project and Project Metadata
 
-[ProjectSetup.csv](#) file will be used to setup MIxS Demo Project and its metadata. 
+[ProjectSetup.csv](https://github.com/JCVenterInstitute/OMeta-Public/blob/master/build/examples/ProjectSetup.csv) file will be used to setup MIxS Demo Project and its metadata. 
  
 First column **Project** describes that section is to create a new project. Second row has project setup attributes and the next row has related data. 
 
@@ -34,7 +34,7 @@ Section starting with **EventMetaAttributes** is to setup event meta attributes.
 
 ## Setup Sample and Event Metadata
 
-[SampleSequencingAssaySetup.csv(#) file will be used to setup sample and event metadata for MIxS Demo Project. 
+[SampleSequencingAssaySetup.csv(https://github.com/JCVenterInstitute/OMeta-Public/blob/master/build/examples/SampleSequencingAssaySetup.csv) file will be used to setup sample and event metadata for MIxS Demo Project. 
 
 Section starting with **SampleMetaAttributes** is to setup sample meta attributes. Second row has required attribute names for sample metadata setup.
 
@@ -57,7 +57,7 @@ Section starting with **EventMetaAttributes** is to setup event meta attributes.
 
 File data template header (first three lines) describes details about data load. First line starts with **#DataTemplate:** following with **EventName**. Second line has required attribute names for the related event and third line gives the hint about each attribute. 
 
-[ProjectUpdate_template.csv](#) file will be used to update MIxS Demo Project data. 
+[ProjectUpdate_template.csv](https://github.com/JCVenterInstitute/OMeta-Public/blob/master/build/examples/ProjectUpdate_template.csv) file will be used to update MIxS Demo Project data. 
 
 | #DataTemplate:ProjectUpdate  | | | | |
 | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ File data template header (first three lines) describes details about data load.
 
 > .../ometa/cli/load_batch.sh ProjectUpdate_template.csv .
 
-[SampleRegistration_template.csv](#) file will be used to register sample for MIxS Demo Project. 
+[SampleRegistration_template.csv](https://github.com/JCVenterInstitute/OMeta-Public/blob/master/build/examples/SampleRegistration_template.csv) file will be used to register sample for MIxS Demo Project. 
 
 | #DataTemplate:SampleRegistration  | | | | | | | | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
