@@ -1,6 +1,6 @@
 You need to have 'General-Admin' role to see Admin menu. New actors need to have 'General-View' role to see public project data.
 
-> Helpful Links: (How to setup first Admin user?)[Installation#create-database]
+> Helpful Links: [How to setup first Admin user?](Installation#create-database)
 
 # Add a new actor
 You need to have 'ActorAdmin' role to add new actor. 
