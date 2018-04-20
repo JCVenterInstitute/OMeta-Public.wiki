@@ -30,7 +30,7 @@ You can download sample data triggering this script. Project Name and Event Name
 
 ### load_batch.sh
 
-You can load data for single event. You can download template file by clicking on **Submit Data** page **Download Template** button which will be available after you choose Project Name and Event Name.
+You can load data for single event. You can download template file on **Submit Data** page by clicking **Download Template** button which will be available after you choose Project Name and Event Name.
 
 **USAGE:** .../ometa/cli/load_multiple.sh SETUP_FILE.csv OUTPUT_PATH
 
